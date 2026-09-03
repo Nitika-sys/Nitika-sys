@@ -2,9 +2,9 @@
 
 🤖 AI/ML Engineer | Python Developer | Data Science Enthusiast
 
-I'm passionate about building intelligent systems that solve real-world problems using Machine Learning, Data Science, and AI.
+I'm passionate about building intelligent systems that solve real-world problems using Machine Learning, Data Science, and AI. This is my PORTFOLIO-👉 **https://nitika-singh.netlify.app/** 
 
-Email Me 👉 ✉️ **nitika.muski@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **nitika.muski@gmail.com** For Project or Anything Else. 😊😊
 
 🔹 Currently looking for AI/ML, Data Science, and Software Engineering opportunities.
 
